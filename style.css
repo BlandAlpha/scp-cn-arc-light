@@ -99,3 +99,15 @@ footer { border-top: 1px solid #777; margin-top: 20px; padding: 10px 0; color: #
   .plate img { width: 119px; margin: 0 0 4px; }
   h1 { font-size: 24px; }
 }
+
+.reference img { border: 1px solid #777; }
+.reference figcaption { margin-top: 4px; }
+.exposure-stage {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 12px;
+  margin: 14px 0;
+}
+.exposure-stage img { outline: 1px solid #666; }
+.exposure-stage h3 { margin: 0; }
+.exposure-stage p { margin: 5px 0 0; }
