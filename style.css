@@ -111,3 +111,10 @@ footer { border-top: 1px solid #777; margin-top: 20px; padding: 10px 0; color: #
 .exposure-stage img { outline: 1px solid #666; }
 .exposure-stage h3 { margin: 0; }
 .exposure-stage p { margin: 5px 0 0; }
+
+.reference-pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+.reference-pair figure { margin: 0; min-width: 0; }
